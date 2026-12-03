@@ -3,10 +3,19 @@ import './globals.css'
 import { LangProvider } from './lib/LangContext'
 
 export const metadata: Metadata = {
-  title: 'AutoSoumission',
+  metadataBase: new URL('https://kayautosoumission.ca'),
+  title: 'KayAutoSoumission',
   description: 'Vendez votre véhicule rapidement au Québec',
   icons: {
     icon: '/logo.png',
+  },
+  openGraph: {
+    title: 'KayAutoSoumission',
+    description: 'Vendez votre véhicule rapidement au Québec',
+    url: 'https://kayautosoumission.ca',
+    siteName: 'KayAutoSoumission',
+    locale: 'fr_CA',
+    type: 'website',
   },
 }
 

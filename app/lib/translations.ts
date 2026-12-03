@@ -44,7 +44,7 @@ export const translations = {
     },
   ],
 },
-      title: 'Pourquoi AutoSoumission?',
+      title: 'Pourquoi KayAutoSoumission?',
       items: [
         { title: '100% Gratuit', desc: 'Aucun frais caché, aucune commission. Le service est entièrement gratuit.' },
         { title: 'Réponse en 24h', desc: "Pas d'attente inutile. Vous recevez une offre réelle rapidement." },
@@ -57,10 +57,10 @@ export const translations = {
       subtitle: "Obtenez une offre réelle en moins de 24h. C'est gratuit.",
       button: 'Soumettre mon véhicule',
     },
-    footer: '© 2026 AutoSoumission. Tous droits réservés.',
+    footer: '© 2026 KayAutoSoumission. Tous droits réservés.',
     apropos: {
-      title: "À propos d'AutoSoumission",
-      description: "AutoSoumission connecte les vendeurs de véhicules avec des acheteurs sérieux à Montréal. Notre mission : rendre la vente rapide, transparente et sans stress.",
+      title: "À propos de KayAutoSoumission",
+      description: "KayAutoSoumission connecte les vendeurs de véhicules avec des acheteurs sérieux à Montréal. Notre mission : rendre la vente rapide, transparente et sans stress.",
       values: [
         { title: 'Gratuit pour le vendeur', desc: 'Vous ne payez jamais rien.' },
         { title: 'Réponse rapide', desc: 'Chaque soumission reçoit une réponse en moins de 24 heures.' },
@@ -130,7 +130,7 @@ export const translations = {
     },
   ],
 },
-      title: 'Why AutoSoumission?',
+      title: 'Why KayAutoSoumission?',
       items: [
         { title: '100% Free', desc: 'No hidden fees, no commission. The service is completely free.' },
         { title: 'Response in 24h', desc: 'No unnecessary wait. You receive a real offer quickly.' },
@@ -143,10 +143,10 @@ export const translations = {
       subtitle: "Get a real offer in under 24h. It's free.",
       button: 'Submit my vehicle',
     },
-    footer: '© 2026 AutoSoumission. All rights reserved.',
+    footer: '© 2026 KayAutoSoumission. All rights reserved.',
     apropos: {
-      title: 'About AutoSoumission',
-      description: 'AutoSoumission connects vehicle sellers with serious buyers in the Montreal area. Our mission: make selling fast, transparent, and stress-free.',
+      title: 'About KayAutoSoumission',
+      description: 'KayAutoSoumission connects vehicle sellers with serious buyers in the Montreal area. Our mission: make selling fast, transparent, and stress-free.',
       values: [
         { title: 'Free for sellers', desc: 'You never pay anything.' },
         { title: 'Fast response', desc: 'Every submission gets a response within 24 hours.' },

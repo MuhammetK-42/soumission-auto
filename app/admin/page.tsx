@@ -71,7 +71,7 @@ export default function Admin() {
       {/* Header */}
       <div className="border-b border-gray-800 px-6 py-4 flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-extrabold">SoumissionAuto <span className="text-orange-500">Admin</span></h1>
+          <h1 className="text-xl font-extrabold">KayAutoSoumission <span className="text-orange-500">Admin</span></h1>
           <p className="text-gray-500 text-xs">Dashboard des soumissions</p>
         </div>
         <a href="/" className="text-sm text-gray-400 hover:text-white transition">← Retour au site</a>
